@@ -1,0 +1,402 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+  --main-color: rgb(210, 222, 50)
+}
+:root{
+  --main-color2: rgb(1, 58, 61)
+}
+:root{
+  --main-color3: rgb(1, 106, 112)
+}
+*{
+  font-family: roboto, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+  text-transform: capitalize;
+  transition: all 0.2s linear;
+  line-height: 1.5;
+}
+html{
+  font-size: 62.5%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+body {
+  background-color:#ffffdd;
+  padding-left: 30rem;
+  z-index: 1000;
+}
+header {
+  background-color: rgb(1, 58, 61);
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 20px;
+  z-index: 1000;
+  text-align: center;
+}
+
+.name {
+  text-transform: uppercase;
+  color: rgb(210, 222, 50);
+  font-size: 3rem;
+  font-weight: bolder;
+  text-align: center;
+}
+
+.lastname {
+  color: white;
+  display: block;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.navbar a {
+  display: block;
+  font-size: 2rem;
+  color: #fff;
+  margin: 2rem 0;
+  text-decoration: none;
+  text-align: center;
+}
+
+.navbar a:hover{
+  letter-spacing: 0.2rem;
+  color: var(--main-color);
+}
+
+.follow a {
+  font-size: 2.5rem;
+  color: #fff;
+}
+
+.follow a:hover {
+color: var(--main-color)
+}
+
+section{
+  padding: 1rem;
+  min-height: 100vh;
+}
+
+.home{
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.home .image {
+  /* flex: <flex-grow> <flex-shrink> <flex-basis>; */
+  flex: 1 1 40rem;
+}
+
+.home .image img{
+  width: 52%;
+}
+
+.home .content{
+flex: 1 1 40rem;
+}
+
+.home .content .hi{
+  font-size: 2rem;
+  color: var(--main-color3);
+}
+
+.home .content h3{
+  font-size: 4.5rem;
+  color: black;
+  text-transform: uppercase;
+}
+
+.home .content h3 span{
+  color: var(--main-color3) ;
+}
+
+.home .content .info{
+  font-size: 2.5rem;
+  color: black;
+  padding: 2.5rem 0;
+}
+
+.home .content .text{
+  font-size: 1.7rem;
+  color: rgb(67, 66, 66);
+  padding: 2.5rem 0;
+  padding-bottom: 3rem;
+}
+
+.btn{
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.8rem 3rem;
+  background-color: var(--main-color2);
+  color: #fff;
+  cursor: pointer;
+  font-size: 1.7rem;
+}
+
+.btn:hover {
+  background-color: var(--main-color);
+  letter-spacing: 0.2rem;
+}
+
+
+.heading{
+  font-size: 4rem;
+  padding-bottom: 1rem;
+  color: black;
+  text-transform: uppercase;
+  
+
+}
+
+.heading span {
+  color: var(--main-color3);
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.about .row-1 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15rem;
+  align-items: center;
+  padding-right: 10rem;
+  
+}
+
+.about .row-1 .image{
+  flex: 0 0 15rem;
+}
+
+.about .row-1 .image img{
+  width: 100%;
+  height: auto;
+  /* object-fit: cover; */
+  border: .5rem solid var(--main-color);
+  border-radius: .5rem;
+  box-shadow: 0 .5rem 1rem var(--main-color2);
+}
+
+.about .row-1 .content{
+  flex: 1 1 50rem;
+}
+
+.about .row-1 .content h3{
+  color :rgb(67, 66, 66);
+  font-size: 3.5rem;
+  flex: 0 0 25rem;
+}
+
+.about .row-1 .content p{
+  color :rgb(82, 82, 82);
+  font-size: 1.7rem;
+  padding: 0.5rem 0;
+}
+
+.about .row-1 .content .box-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  margin-bottom: 2rem;
+}
+
+.about .row-1 .content .box-container .box span {
+  color: var(--main-color3);
+  font-weight: bold;
+}
+
+
+.about .row-2 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.about .row-2 .skills {
+  flex: 1 1 40rem;
+}
+
+.about .row-2 .skills .progress {
+  padding: 1rem 0;
+}
+.about .row-2 .skills .progress h3 {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.7rem 0;
+  font-size: 1.7rem;
+  color: #111;
+  font-weight: 400;
+}
+
+.about .row-2 .skills .progress .bar {
+  width: 100%;
+  background-color: rgb(204, 204, 171);
+  height: 1rem;
+  border-radius: 50rem;
+  overflow: hidden;
+}
+
+.about .row-2 .skills .progress .bar span {
+  display: block;
+  height: 100%;
+  background-color: var(--main-color3);
+  border-radius: 50rem;
+}
+
+.about .row-2 .skills .progress:nth-child(1) .bar span {
+  width: 85%;
+}
+.about .row-2 .skills .progress:nth-child(2) .bar span {
+  width: 80%;
+}
+.about .row-2 .skills .progress:nth-child(3) .bar span {
+  width: 80%;
+}
+
+.about .row-2 .box-container {
+  flex: 1 1 40rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.about .row-2 .box-container .box {
+  flex: 1 1 20rem;
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+.about .row-2 .box-container .box h3 {
+  color: var(--main-color);
+  font-size: 3rem;
+}
+
+.about .row-2 .box-container .box p {
+  color: #666;
+  font-size: 1.7rem;
+}
+
+
+.projects .box img {
+  width: 100%;          /* scale to fit box width */
+  max-width: 220px;     /* control max width */
+  height: auto;         /* keep full proportions */
+  object-fit: contain;  /* show the whole image */
+  
+  border-radius: .5rem;
+  box-shadow: 0 .5rem 1rem var(--main-color2);
+  display: block;
+  margin: 0 auto;       /* center inside box */
+}
+
+
+
+.projects .box-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.projects .box {
+  flex: 1 1 22rem;   
+  max-width: 25rem;
+  background: #fff;
+  padding: 1rem;
+  text-align: center;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.1);
+}
+
+
+
+
+
+
+
+/* شبکه‌ی پروژه‌ها: چهار تا کنار هم، واکنش‌گرا */
+.projects .box-container{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+/* استایل کارت‌ها و هم‌قد شدن */
+.projects .box{
+  background: #fff;
+  border-radius: .6rem;
+  box-shadow: 0 .5rem 1rem rgba(0,0,0,.12);
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;   /* برای هم‌قد کردن محتوا */
+  min-height: 42rem;        /* قد کلی کارت (دلخواه؛ تنظیم کن) */
+}
+
+/* قاب ثابت برای عکس – همه عکس‌ها در یک اندازه‌ی برابر نمایش داده می‌شوند */
+.projects .thumb{
+  width: 100%;
+  height: 180px;            /* ارتفاع یکسان برای همه‌ی عکس‌ها */
+  background: #fffff7;      /* کمی زمینه‌ی روشن */
+  border: .5rem solid var(--main-color);
+  border-radius: .5rem;
+  box-shadow: 0 .3rem .8rem rgba(0,0,0,.08);
+  display: flex;            /* مرکز چین کردن خود عکس */
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+/* خودِ عکس: کامل دیده شود، بدون کراپ */
+.projects .thumb img{
+  max-width: 100%;
+  max-height: 100%;
+  height: auto;
+  object-fit: contain;      /* ⬅️ هیچ برشی انجام نمی‌شود */
+  display: block;
+}
+
+/* عنوان و متن هم‌تراز و مرتب */
+.projects .box h3{
+  font-size: 1.8rem;
+  color: var(--main-color3);
+  margin: .4rem 0 .2rem;
+  text-align: center;
+}
+
+.projects .box p{
+  font-size: 1.4rem;
+  color: #555;
+  text-align: center;
+  flex: 1;                  /* متن فضا را پر می‌کند تا ارتفاع کارت‌ها برابر شود */
+}
+
+/* اگر دکمه داشته باشی، پایین کارت می‌چسبد */
+.projects .box .btn{
+  align-self: center;
+}
+
+/* شکست واکنش‌گرا در عرض‌های کوچک‌تر */
+@media (max-width: 1100px){
+  .projects .box-container{ grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px){
+  .projects .box-container{ grid-template-columns: 1fr; }
+}
+

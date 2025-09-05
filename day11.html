@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="console.log(`card quantity is : ${cardQuantity}`)">Show Quantity</button>
+    <button onclick="cardQuantity=cardQuantity+1;
+    console.log(`+1 is clicked`)"
+    >Add +1 </button>
+    <button onclick="cardQuantity=cardQuantity+2;
+    console.log(`+2 is clicked`)">Add +2 </button>
+    <button onclick="cardQuantity=cardQuantity+3;
+    console.log(`+3 is clicked`)">Add +3 </button>
+    <button onclick="cardQuantity= 0">Reset </button>
+    <script>
+      let cardQuantity= 0;  
+    </script>
+
+</body>
+</html>
